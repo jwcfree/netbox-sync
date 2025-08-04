@@ -1,0 +1,5 @@
+include:
+  - project: "devops/CICD"
+    ref: master
+    file: entrypoint.yml
+

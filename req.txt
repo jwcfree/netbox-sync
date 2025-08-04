@@ -1,0 +1,11 @@
+certifi==2025.6.15
+charset-normalizer==3.4.2
+hvac==2.3.0
+idna==3.10
+logger==1.4
+packaging==25.0
+pynetbox==7.5.0
+pyvmomi==9.0.0.0
+requests==2.32.4
+urllib3==2.5.0
+xmltodict==0.14.2
